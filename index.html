@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realizacje | Porcelana Mignasiak</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #FDFCF7 0%, #EFECE1 100%);
+            --text-color: #122443;
+            --accent-color: #BA9653;
+            --btn-bg: rgba(18, 36, 67, 0.05);
+            --btn-hover: rgba(18, 36, 67, 0.12);
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .wrapper { width: 100%; max-width: 480px; text-align: center; }
+        .profile-img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 24px;
+            object-fit: contain;
+            border: 2px solid var(--accent-color);
+            margin-bottom: 24px;
+            box-shadow: 0 8px 24px rgba(18, 36, 67, 0.12);
+        }
+        h1 { font-size: 22px; font-weight: 700; margin-bottom: 24px; text-transform: lowercase; }
+        
+        /* Styl sekcji przygotowania */
+        .info-box {
+            background: rgba(186, 150, 83, 0.1);
+            padding: 30px;
+            border-radius: 16px;
+            margin: 20px 0;
+            border: 1px dashed var(--accent-color);
+            color: var(--text-color);
+        }
+
+        /* Styl przycisków */
+        .links-container { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--btn-bg);
+            color: var(--text-color);
+            border: 1px solid rgba(18, 36, 67, 0.08);
+            padding: 16px 20px;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease-in-out;
+        }
+        .link-btn:hover { background-color: var(--btn-hover); }
+        .link-btn i { margin-right: 10px; color: var(--accent-color); }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <img class="profile-img" src="https://porcelanamignasiak.com/nowe logo.jpg" alt="porcelana mignasiak">
+        <h1>porcelana mignasiak</h1>
+        
+        <!-- Komunikat -->
+        <div class="info-box">
+            <i class="fas fa-tools" style="font-size: 24px; color: var(--accent-color); margin-bottom: 10px;"></i>
+            <p>Strona w przygotowaniu. Zapraszamy wkrótce!</p>
+        </div>
+
+        <!-- Pasek przycisków -->
+        <div class="links-container">
+            <a href="index.html" class="link-btn">
+                <i class="fas fa-home"></i> Powrót do strony głównej
+            </a>
+            <a href="mailto:mmm@porcelanamignasiak.com" class="link-btn">
+                <i class="fas fa-envelope"></i> mmm@porcelanamignasiak.com
+            </a>
+        </div>
+    </div>
+</body>
+</html>

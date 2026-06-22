@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="porcelanamignasiak.com - Oficjalne linki i social media.">
+    <title>porcelanamignasiak.com Official</title>
+    
+    <!-- ===== FAVICON & APPLE ICON ===== -->
+    <link rel="icon" href="/favicon.ico" sizes="any"> <!-- jeśli masz favicon.ico -->
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    
+    <!-- Dla Android / Chrome -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/web-app-manifest-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/web-app-manifest-512x512.png">
+    
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #FDFCF7 0%, #EFECE1 100%);
+            --text-color: #122443;
+            --btn-bg: rgba(18, 36, 67, 0.05);
+            --btn-hover: rgba(18, 36, 67, 0.12);
+            --accent-color: #BA9653;
+            --copy-btn-bg: rgba(186, 150, 83, 0.1);
+            --copy-btn-hover: rgba(186, 150, 83, 0.22);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 24px;
+            object-fit: contain;
+            border: 2px solid var(--accent-color);
+            margin-bottom: 24px;
+            box-shadow: 0 8px 24px rgba(18, 36, 67, 0.12);
+        }
+
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 4px;
+            text-transform: lowercase;
+        }
+
+        .username {
+            font-size: 14px;
+            color: var(--accent-color);
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+
+        .bio {
+            font-size: 15px;
+            line-height: 1.5;
+            opacity: 0.85;
+            margin-bottom: 32px;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .phone-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            width: 100%;
+            background-color: rgba(18, 36, 67, 0.02);
+            padding: 12px;
+            border-radius: 16px;
+            border: 1px solid rgba(18, 36, 67, 0.06);
+        }
+
+        .link-btn, .copy-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.2s ease-in-out;
+            width: 100%;
+            position: relative;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .link-btn {
+            background-color: var(--btn-bg);
+            color: var(--text-color);
+            border: 1px solid rgba(18, 36, 67, 0.08);
+            padding: 16px 20px;
+            font-size: 16px;
+        }
+
+        .copy-btn {
+            background-color: var(--copy-btn-bg);
+            color: var(--text-color);
+            border: 1px solid rgba(186, 150, 83, 0.3);
+            font-size: 14px;
+            padding: 14px 20px;
+        }
+
+        .link-btn i.main-icon, .copy-btn i.main-icon {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .link-btn i.main-icon { color: var(--accent-color); font-size: 18px; }
+        .copy-btn i.main-icon { color: var(--accent-color); font-size: 15px; }
+
+        .link-btn:hover { background-color: var(--btn-hover); transform: translateY(-1px); }
+        .copy-btn:hover { background-color: var(--copy-btn-hover); transform: translateY(-1px); }
+
+        /* SEKCJA QR */
+        .qr-section {
+            margin: 30px 0 20px;
+            padding: 24px 20px;
+            background: transparent;
+            border-radius: 20px;
+            box-shadow: 0 6px 20px rgba(18, 36, 67, 0.08);
+        }
+
+        .qr-title {
+            font-size: 15px;
+            color: var(--accent-color);
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .qr-code {
+            width: 100%;
+            max-width: 240px;
+            height: auto;
+            margin: 0 auto;
+            border: 4px solid var(--accent-color);
+            border-radius: 16px;
+            padding: 10px;
+            background: transparent;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .qr-text {
+            margin-top: 12px;
+            font-size: 13px;
+            opacity: 0.8;
+        }
+
+        .toast {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.8);
+            background-color: #122443;
+            color: #FDFCF7;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 16px;
+            box-shadow: 0 10px 25px rgba(18, 36, 67, 0.2);
+            border: 1px solid var(--accent-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.25s ease;
+            z-index: 9999;
+        }
+        
+        .toast.show {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <img class="profile-img" src="https://porcelanamignasiak.com/nowe logo.jpg" alt="porcelana mignasiak">
+        
+        <h1>porcelana mignasiak</h1>
+        <div class="username">@porcelanamignasiak</div>
+        <p class="bio">Oficjalne numery kontaktowe oraz profile społecznościowe.</p>
+
+        <div class="links-container">
+            <!-- Telefon 1 -->
+            <div class="phone-group">
+                <a href="tel:+48888680221" class="link-btn">
+                    <i class="fas fa-phone main-icon"></i> Telefon Małgorzaty Ignasiak
+                </a>
+                <button class="copy-btn" onclick="copyNumber('+48888680221')">
+                    <i class="far fa-copy main-icon"></i> Kopiuj nr telefonu
+                </button>
+            </div>
+
+            <!-- Telefon 2 -->
+            <div class="phone-group">
+                <a href="tel:+48888754921" class="link-btn">
+                    <i class="fas fa-phone main-icon"></i> Telefon Macieja Ignasiaka
+                </a>
+                <button class="copy-btn" onclick="copyNumber('+48888754921')">
+                    <i class="far fa-copy main-icon"></i> Kopiuj nr telefonu
+                </button>
+            </div>
+
+            <!-- Telefon 3 -->
+            <div class="phone-group">
+                <a href="tel:+48888680229" class="link-btn">
+                    <i class="fas fa-phone main-icon"></i> Telefon Marcina Ignasiaka
+                </a>
+                <button class="copy-btn" onclick="copyNumber('+48888680229')">
+                    <i class="far fa-copy main-icon"></i> Kopiuj nr telefonu
+                </button>
+            </div>
+
+       <!-- Social Media -->
+            <a href="https://www.facebook.com/profile.php?id=100057840438188" class="link-btn" target="_blank">
+                <i class="fab fa-facebook main-icon"></i> Facebook Porcelanamignasiak
+            </a>
+
+            <a href="https://www.facebook.com/ma.gorzata.ignasiak" class="link-btn" target="_blank">
+                <i class="fab fa-facebook main-icon"></i> Facebook Małgorzata Ignasiak
+            </a>
+
+            <a href="https://www.messenger.com/t/963109343775656" class="link-btn" target="_blank">
+                <i class="fab fa-facebook-messenger main-icon"></i> Messenger
+            </a>
+
+            <a href="mailto:mmm@porcelanamignasiak.com" class="link-btn">
+                <i class="fas fa-envelope main-icon"></i> kontakt mailowy
+            </a>
+        </div>
+
+        <!-- KOD QR -->
+        <div class="qr-section">
+            <div class="qr-title">🔗 Zeskanuj kod QR</div>
+            <img src="qr_porcelana_transparent.png" alt="Kod QR - porcelanamignasiak.com" class="qr-code">
+            <p class="qr-text">https://porcelanamignasiak.com</p>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle" style="color: #BA9653;"></i> Skopiowano do schowka!
+    </div>
+
+    <script>
+        function copyNumber(number) {
+            navigator.clipboard.writeText(number).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), 2200);
+            }).catch(err => console.error(err));
+        }
+    </script>
+</body>
+</html>
